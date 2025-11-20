@@ -11,9 +11,9 @@ def cal_sum():
 
     if BMI < 18:
         Result = "Underweight"
-    elif BMI >= 18:
+    elif BMI >= 18 and BMI < 30:
         Result = "Normal"
-    elif BMI >= 30:
+    elif BMI >= 30 and BMI < 35:
         Result = "Overweight"
     elif BMI >= 35:
         Result = "Obese"
